@@ -1,0 +1,102 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="task1.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Daily Tasks</h1>
+            <p>Organize your day and get things done!</p>
+        </header>
+
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form>
+                <input type="text" placeholder="Enter task title" required>
+
+                <input type="date" required>
+
+                <select required>
+                    <option value="">Select Priority</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section class="filters">
+            <button>All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </section>
+
+        <section class="task-list">
+            <h2>My Tasks</h2>
+
+            <div class="task">
+                <input type="checkbox">
+                <span class="task-title">Complete HTML Assignment</span>
+                <span class="priority high">High</span>
+                <span class="date">2027-01-02</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </div>
+
+            <div class="task">
+                <input type="checkbox">
+                <span class="task-title">Study Database Concepts</span>
+                <span class="priority medium">Medium</span>
+                <span class="date">2027-01-03</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </div>
+
+            <div class="task completed">
+                <input type="checkbox" checked>
+                <span class="task-title">Read Computer Architecture Notes</span>
+                <span class="priority low">Low</span>
+                <span class="date">2027-01-01</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </div>
+
+            <div class="task">
+                <input type="checkbox">
+                <span class="task-title">Practice JavaScript</span>
+                <span class="priority high">High</span>
+                <span class="date">2027-01-04</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </div>
+
+            <div class="task completed">
+                <input type="checkbox" checked>
+                <span class="task-title">Organize Study Schedule</span>
+                <span class="priority medium">Medium</span>
+                <span class="date">2027-01-01</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Stay organized. Stay productive!</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
